@@ -16,7 +16,24 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 Add Code Here
+```
+string = input("Enter a string: ")
+index = int(input("Enter the index: "))
+
+if 0 <= index < len(string):
+    result = string[:index] + string[index+1:]
+    print("String after removal:", result)
+else:
+    print("Invalid index")
+```
 
 ## Output
+```
+Enter a string: python
+Enter the index: 2
+String after removal: pyhon
+```
 
 ## Result
+
+The character 't' at index 2 is removed from "python", giving "pyhon
