@@ -14,7 +14,22 @@ To write a Python program to check whether the string `"google"` is a **palindro
 ## 🧾 Program
 
 Add code here
+```
+string = "google"
+reverse = ""
+
+for i in string:
+    reverse = i + reverse
+
+if string == reverse:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
+````
 
 ## Output
-
+```
+Not a Palindrome
+```
 ## Result
+"google" is not a palindrome because its reverse is "elgoog".
