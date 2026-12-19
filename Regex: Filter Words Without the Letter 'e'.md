@@ -15,6 +15,25 @@ To write a Python program that filters out and returns all elements from a list 
 
 ## 🧾 Program
 Add code here
+```
+import re
+
+words = ["apple", "banana", "cherry", "mango", "grape", "kiwi"]
+
+result = []
+
+for word in words:
+    if not re.search('e', word):
+        result.append(word)
+
+print("Filtered list:", result)
+```
+
 ## Output
+```
+Filtered list: ['banana', 'mango', 'kiwi']
+```
 
 ## Result
+['banana', 'mango', 'kiwi']
+
